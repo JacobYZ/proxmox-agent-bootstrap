@@ -1,0 +1,14 @@
+# Optional: pin your preferred model and reasoning effort here.
+# model = "gpt-5"
+# model_reasoning_effort = "high"
+
+[projects."__AGENT_WORK__"]
+trust_level = "trusted"
+
+[features]
+terminal_resize_reflow = true
+memories = true
+prevent_idle_sleep = true
+
+[notice]
+hide_rate_limit_model_nudge = true
