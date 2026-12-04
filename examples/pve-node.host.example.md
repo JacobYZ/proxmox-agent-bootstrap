@@ -13,7 +13,7 @@ values below with verified output from `hostnamectl`, `pveversion -v`,
 
 ## Cluster Role
 
-- Cluster: `homelab-cluster` (standalone or clustered — verify with `sudo -n pvecm status`)
+- Cluster: `homelab-cluster` (standalone or clustered; verify with `sudo -n pvecm status`)
 - Intended role: general-purpose LXCs and IaC operations
 - Management LXC: `700` (`iac-mgmt.example.internal`)
 

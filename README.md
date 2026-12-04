@@ -18,7 +18,7 @@ Privilege escalation on a hypervisor should always be deliberate:
 | --- | --- | --- |
 | `preserve` *(default)* | Leaves existing sudo policy untouched | Hosts with manually managed sudoers |
 | `readonly` *(recommended)* | Grants `NOPASSWD` **only** to read-only Proxmox discovery (`pvesm status`, `qm list/status`, `pct list/status`, `pvecm status`, `pveversion`) via `visudo`-checked drop-in | Day-to-day agent diagnostics, drift checks, and plan generation |
-| `full` *(opt-in warning)* | Grants passwordless `ALL` sudo | Dedicated, isolated lab hosts only — explicit host-level trust decision |
+| `full` *(opt-in warning)* | Grants passwordless `ALL` sudo | Dedicated, isolated lab hosts only (explicit host-level trust decision) |
 
 Both templates keep destructive guardrails enabled:
 - `templates/claude-settings.json` sets `"defaultMode": "default"` and disables dangerous permission-skip prompts.
