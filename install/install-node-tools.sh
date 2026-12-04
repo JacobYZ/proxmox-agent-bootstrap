@@ -15,7 +15,8 @@ append_nvm_loader() {
   local target="$1"
 
   touch "${target}"
-  if grep -q 'NVM_DIR="\$HOME/.nvm"' "${target}"; then
+  # shellcheck disable=SC2016
+  if grep -Fq 'NVM_DIR="$HOME/.nvm"' "${target}"; then
     return 0
   fi
 
